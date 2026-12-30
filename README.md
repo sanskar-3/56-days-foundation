@@ -44,3 +44,16 @@ A structured 56-day learning journey to strengthen my Computer Engineering found
 - Wireshark
 
 **Started:** 23 December 2026
+
+## Repository Structure
+
+- `DECOA/` — Digital Electronics and Computer Organization
+- `C/` — C programming exercises
+- `DSA/` — Data Structures and Algorithms using C++
+
+## Learning Progress
+
+- Day 1: Number systems and C fundamentals
+- Day 2: Logic gates, conditions and loops
+- Day 5: Boolean algebra, C loops and arrays
+- Day 6: Sequential circuits, functions and linear search
